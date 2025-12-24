@@ -1,0 +1,31 @@
+(env) PS D:\projects\makine ogrenmesi\weather_predictor> python .\predictor\ml\train_model.py
+📂 Loading data from: D:\projects\makine ogrenmesi\weather_predictor\predictor\data\cleaned_weather_data.csv
+⚙️ Calculating time-series features (Lags & Rolling)...
+
+🔍 Phase 1: Tuning Regressor Hyperparameters...
+Fitting 3 folds for each of 8 candidates, totalling 24 fits
+--------------------------------------------------
+✅ BEST PARAMETERS: {'estimator__learning_rate': 0.01, 'estimator__max_depth': 6, 'estimator__n_estimators': 1000}
+--------------------------------------------------
+
+========================================================================================================================
+                                        FINAL PERFORMANCE MATRIX (ALL 8 TARGETS)                                     
+
+========================================================================================================================
+Target Variable           | MAE             | RMSE            | R2 Score
+------------------------------------------------------------------------------------------------------------------------
+temperature_c             | 0.6259          | 1.7303          | 0.9580
+pressure_hpa              | 0.2680          | 0.4223          | 0.9954
+relative_humidity_pct     | 3.8062          | 5.6479          | 0.8395
+precipitation_total_mm    | 0.0029          | 0.0136          | -2.1047
+shortwave_radiation_w_m2  | 25.7375         | 57.8602         | 0.9325
+uv_index                  | 0.1282          | 0.2886          | 0.9328
+Wx                        | 0.5415          | 0.7702          | 0.9533
+Wy                        | 0.4426          | 0.7053          | 0.9432
+
+========================================================================================================================
+                                        FINAL PHASE: RE-TRAINING ON 100% DATASET                                     
+
+========================================================================================================================
+
+🚀 SUCCESS: Recursive-Ready Regressor saved at: D:\projects\makine ogrenmesi\weather_predictor\predictor\ml\weather_regressor.pkl
