@@ -1,62 +1,70 @@
-# Haviz ML - Hava Durumu Tahmin Sistemi
+# Haviz ML – Weather Forecasting System
 
-Django ve makine öğrenmesi kullanarak hava durumu tahmini yapan web uygulaması.
+A web application that performs weather forecasting using Django and machine learning techniques.
 
-## Özellikler
+## Features
 
-- Django REST Framework ile API endpoint'leri
-- XGBoost ve scikit-learn ile makine öğrenmesi modelleri
-- Hava durumu verilerinin temizlenmesi ve işlenmesi
-- 24 saatlik hava durumu tahminleri
+- API endpoints built with Django REST Framework
+- Machine learning models using XGBoost and scikit-learn
+- Weather data cleaning and preprocessing
+- 24-hour weather forecasts
 
-## Gereksinimler
+## Requirements
 
-- Python 3.0+
+- Python 3.8+
 - pip
 
-## Kurulum
+## Installation
 
-1. Projeyi klonlayın:
+1. Clone the repository:
 ```bash
 git clone <repository-url>
 cd haviz-ml
-```
+````
 
-2. Sanal ortam oluşturun (önerilir):
+2. Create a virtual environment (recommended):
+
 ```bash
 python -m venv venv
 ```
 
-3. Sanal ortamı aktifleştirin:
-   - Windows:
-   ```bash
-   venv\Scripts\activate
-   ```
-   - Linux/Mac:
-   ```bash
-   source venv/bin/activate
-   ```
+3. Activate the virtual environment:
 
-4. Bağımlılıkları yükleyin:
+* Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+* Linux/Mac:
+
+```bash
+source venv/bin/activate
+```
+
+4. Install dependencies:
+
 ```bash
 cd django
 pip install -r requirements.txt
 ```
 
-5. Veritabanı migrasyonlarını çalıştırın:
+5. Run database migrations:
+
 ```bash
 cd weather_predictor
 python manage.py migrate
 ```
 
-6. Sunucuyu başlatın:
+6. Start the development server:
+
 ```bash
 python manage.py runserver
 ```
 
-Uygulama `http://127.0.0.1:8000/` adresinde çalışacaktır.
+The application will be available at `http://127.0.0.1:8000/`.
 
-## Proje Yapısı
+## Project Structure
 
 ```
 haviz-ml/
@@ -66,38 +74,40 @@ haviz-ml/
 │       ├── manage.py
 │       ├── db.sqlite3
 │       ├── predictor/
-│       │   ├── ml/              # Makine öğrenmesi modelleri
-│       │   ├── data/            # Veri dosyaları
-│       │   └── views.py         # API view'ları
+│       │   ├── ml/              # Machine learning models
+│       │   ├── data/            # Dataset files
+│       │   └── views.py         # API views
 │       └── weather_predictor/
-│           └── settings.py      # Django ayarları
+│           └── settings.py      # Django configuration
 └── README.md
 ```
 
-## API Kullanımı
+## API Usage
 
-### Hava Durumu Tahmini
+### Weather Forecast
 
-```bash
+```http
 GET /api/weather-forecast/
 ```
 
-24 saatlik hava durumu tahmini döner.
+Returns a 24-hour weather forecast.
 
-## Teknolojiler
+## Technologies
 
-- Django 5.2.9
-- Django REST Framework
-- scikit-learn
-- XGBoost
-- pandas
-- numpy
+* Django 5.2.9
+* Django REST Framework
+* scikit-learn
+* XGBoost
+* pandas
+* numpy
 
-## Lisans
+## License
 
-Bu proje özel bir projedir.
+This project is private.
 
-## Ekip
-Naciye Kaya
-Louai Aldalati
-Kaan Civelek
+## Team
+
+* **Naciye Kaya**
+* **Louai Aldalati**
+* **Kaan Civelek**
+
